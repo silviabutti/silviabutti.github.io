@@ -11,7 +11,7 @@ redirect_from:
 
 ### Conferences Programme Committees
 
-I have served on the PC of [ICALP'26](https://icalppodcspaa2026.cs.rhul.ac.uk/icalp/), [CP'25](https://cp2025.a4cp.org/), [CP'24](https://cp2024.a4cp.org/), and the [CP'26 Doctoral Program](https://satcpdp26.github.io/).
+I have served on the PC of [LICS'27](https://lics.siglog.org/lics27/index.php), [ICALP'26](https://icalppodcspaa2026.cs.rhul.ac.uk/icalp/), [CP'25](https://cp2025.a4cp.org/), [CP'24](https://cp2024.a4cp.org/), and the [CP'26 Doctoral Program](https://satcpdp26.github.io/).
 
 ### Peer Reviews
 
@@ -35,6 +35,7 @@ I have collaborated with a number of excellent outreach initiatives, including:
 * [The UNIQ Summer School](https://www.uniq.ox.ac.uk)
 * [The Oxford Computer Science Challenge Club](https://www.cs.ox.ac.uk/challengeclub/)
 * [The London Universities Sixth Form Computing Conference](https://www.imperial.ac.uk/events/209069/sixth-form-conference/)
+* [Unlocking AI & Computer Science](https://www.kcl.ac.uk/unlocking-aics)
 
 
 ## Links
