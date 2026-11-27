@@ -15,4 +15,4 @@ I completed my PhD at Universitat Pompeu Fabra (Barcelona, ES) under the supervi
 ## News
 I am recruiting a PhD student for a **fully-funded studentship at KCL**! Details are available [here](https://www.kcl.ac.uk/study/funding/funding-opportunities/approximation-of-constraint-satisfaction-problems) (application deadline 22 January 2027). Interested candidates are welcome to contact me to informally discuss their application.
 
-<sup>Please refrain from sending AI-generated expressions of interest. When it comes to effective communication, I value quality over quantity.</sup>
+<sup>Please refrain from sending AI-generated expressions of interest. When it comes to effective communication, as with many other things in life, I value quality over quantity.</sup>
